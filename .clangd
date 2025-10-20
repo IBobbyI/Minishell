@@ -1,0 +1,2 @@
+CompileFlags:
+  Add: [-Wall, -Wextra, -Wmissing-prototypes -Wmissing-declarations -Wunused -Wunused-parameter]

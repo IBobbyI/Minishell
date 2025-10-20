@@ -1,0 +1,15 @@
+# Object files
+build/
+*.o
+
+# Executable
+minishell
+
+# Docs
+#doc/
+
+# Tester
+minishell_tester/
+
+# Vim swap files
+*.swp
